@@ -74,11 +74,15 @@ harness itself; bring your own LLM client where a step needs one.
 - **`loop`** — implemented & tested: `run_loop(step, verify, …)` with explicit
   `StopReason` (converged / max-steps / budget / no-progress) and
   `retry_with_backoff` (injectable sleep+rng, testable without waiting).
+- **`harness`** — implemented & tested: `Runner` captures a structured `RunLog`
+  (passed / stop-reason / steps / tokens / per-attempt history) with a `JsonlSink`
+  run history, and `GoldenStore` does snapshot-style golden comparison.
 - **`tools/pbip`** — implemented & tested: `.pbip`/TMDL + legacy `model.bim`
   catalog extractor (`pbip-catalog` CLI + `extract()` API).
-- **`harness`** (Runner/RunLog/golden), **`tools/polars_utils`**,
-  **`tools/legacy`** — stubbed with their contracts; land next.
+- **`tools/polars_utils`**, **`tools/legacy`** — stubbed with their contracts;
+  land next.
 
+All three pillars (`context` · `loop` · `harness`) are now implemented.
 See `docs/architecture.md`.
 
 ## License
