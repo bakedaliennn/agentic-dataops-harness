@@ -66,11 +66,16 @@ harness itself; bring your own LLM client where a step needs one.
 
 ## Status
 
-🚧 In progress. The **`.pbip` / TMDL catalog extractor** is implemented and
-tested (`pbip-catalog` CLI + `extract()` API; parses TMDL and legacy `model.bim`
-into tables/columns/measures/relationships). The three pillars (`context`,
-`loop`, `harness`) are stubbed with their contracts and land next. See
-`docs/architecture.md`.
+🚧 In progress.
+
+- **`loop`** — implemented & tested: `run_loop(step, verify, …)` with explicit
+  `StopReason` (converged / max-steps / budget / no-progress) and
+  `retry_with_backoff` (injectable sleep+rng, testable without waiting).
+- **`tools/pbip`** — implemented & tested: `.pbip`/TMDL + legacy `model.bim`
+  catalog extractor (`pbip-catalog` CLI + `extract()` API).
+- **`context`**, **`harness`** — stubbed with their contracts; land next.
+
+See `docs/architecture.md`.
 
 ## License
 
