@@ -22,6 +22,9 @@ dev = [
     "ruff>=0.5",
 ]
 
+[project.scripts]
+pbip-catalog = "agentic_harness.tools.pbip.cli:main"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/agentic_harness"]
 

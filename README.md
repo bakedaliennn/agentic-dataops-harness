@@ -1,5 +1,9 @@
 # agentic-dataops-harness
 
+[![CI](https://github.com/OWNER/agentic-dataops-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/agentic-dataops-harness/actions/workflows/ci.yml)
+
+> Replace `OWNER` in the badge URL above with your GitHub username once the repo is pushed.
+
 A toolkit for running **LLM agents against real data-engineering work** —
 reliably, repeatably, and within a token budget. It is the harness, the
 **context engineering**, and the **loop engineering** layer I designed for
@@ -62,8 +66,11 @@ harness itself; bring your own LLM client where a step needs one.
 
 ## Status
 
-🚧 Scaffolding. Pillars and tools are stubbed with their contracts; logic lands
-incrementally. See `docs/architecture.md`.
+🚧 In progress. The **`.pbip` / TMDL catalog extractor** is implemented and
+tested (`pbip-catalog` CLI + `extract()` API; parses TMDL and legacy `model.bim`
+into tables/columns/measures/relationships). The three pillars (`context`,
+`loop`, `harness`) are stubbed with their contracts and land next. See
+`docs/architecture.md`.
 
 ## License
 

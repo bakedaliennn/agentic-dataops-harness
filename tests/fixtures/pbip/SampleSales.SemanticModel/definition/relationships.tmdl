@@ -1,0 +1,8 @@
+relationship 5a1e0000-0000-0000-0000-000000000001
+	fromColumn: Sales.ProductKey
+	toColumn: Product.ProductKey
+
+relationship 5a1e0000-0000-0000-0000-000000000002
+	crossFilteringBehavior: bothDirections
+	fromColumn: Sales.OrderDate
+	toColumn: Date.Date

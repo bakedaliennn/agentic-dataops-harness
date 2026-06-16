@@ -1,0 +1,15 @@
+table Date
+	lineageTag: bbbb2222-0000-0000-0000-000000000000
+
+	column Date
+		dataType: dateTime
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Month
+		dataType: string
+		sourceColumn: Month
