@@ -1,8 +1,6 @@
 # agentic-dataops-harness
 
-[![CI](https://github.com/OWNER/agentic-dataops-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/agentic-dataops-harness/actions/workflows/ci.yml)
-
-> Replace `OWNER` in the badge URL above with your GitHub username once the repo is pushed.
+[![CI](https://github.com/bakedaliennn/agentic-dataops-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/bakedaliennn/agentic-dataops-harness/actions/workflows/ci.yml)
 
 A toolkit for running **LLM agents against real data-engineering work** —
 reliably, repeatably, and within a token budget. It is the harness, the
