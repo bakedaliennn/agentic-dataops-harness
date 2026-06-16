@@ -1,0 +1,6 @@
+# Normalize line endings to LF in the repo and on checkout (consistent across OSes).
+* text=auto eol=lf
+
+# TMDL / PBIP fixtures are indentation- and newline-sensitive; keep them LF.
+*.tmdl text eol=lf
+*.pbip text eol=lf

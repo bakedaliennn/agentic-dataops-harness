@@ -68,12 +68,16 @@ harness itself; bring your own LLM client where a step needs one.
 
 🚧 In progress.
 
+- **`context`** — implemented & tested: `ContextBuilder` (relevance-rank + pack
+  under a token budget, drops noise), `Pruner` (shrink-to-fit), and a file-based
+  `MemoryStore` (one fact per markdown file with frontmatter).
 - **`loop`** — implemented & tested: `run_loop(step, verify, …)` with explicit
   `StopReason` (converged / max-steps / budget / no-progress) and
   `retry_with_backoff` (injectable sleep+rng, testable without waiting).
 - **`tools/pbip`** — implemented & tested: `.pbip`/TMDL + legacy `model.bim`
   catalog extractor (`pbip-catalog` CLI + `extract()` API).
-- **`context`**, **`harness`** — stubbed with their contracts; land next.
+- **`harness`** (Runner/RunLog/golden), **`tools/polars_utils`**,
+  **`tools/legacy`** — stubbed with their contracts; land next.
 
 See `docs/architecture.md`.
 
