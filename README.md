@@ -79,11 +79,14 @@ harness itself; bring your own LLM client where a step needs one.
   run history, and `GoldenStore` does snapshot-style golden comparison.
 - **`tools/pbip`** — implemented & tested: `.pbip`/TMDL + legacy `model.bim`
   catalog extractor (`pbip-catalog` CLI + `extract()` API).
-- **`tools/polars_utils`**, **`tools/legacy`** — stubbed with their contracts;
-  land next.
+- **`tools/polars_utils`** — implemented & tested: `profile`, `assert_unique` /
+  `duplicate_keys`, `safe_join` (match-rate + cardinality validation),
+  `coerce_dates`.
+- **`tools/legacy`** — implemented & tested: `read_html_tables`,
+  `read_fixed_width`, `clean_messy_table` / `read_messy_excel`.
 
-All three pillars (`context` · `loop` · `harness`) are now implemented.
-See `docs/architecture.md`.
+All three pillars (`context` · `loop` · `harness`) and all tools are
+implemented — 43 tests green. See `docs/architecture.md`.
 
 ## License
 
